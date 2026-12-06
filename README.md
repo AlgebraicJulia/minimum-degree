@@ -8,7 +8,7 @@ edges in O(mn) time and O(m + n) space. It returns the inverse permutation
 ## Python
 
     md(xadj, adjncy=None, vwght=None, *, external=True, dense=10.0, mass=True, twin=False,
-       compress=False)
+       compress=False, exact=True)
 
 The package needs NumPy (and SciPy, for sparse matrices), and a C compiler
 to build the library. From this directory:
@@ -82,7 +82,12 @@ repeated entries; `md_check` (`md_l_check`) checks that too, in O(m + n) time.
   - `mass`: mass elimination
   - `twin`: false-twin detection
   - `compress`: merge the vertices with the same closed neighborhood first
+  - `exact`: exact degrees (the default); otherwise the approximate degrees
+    of AMD (with `external`; without it, those of its variant AMDATR): upper
+    bounds that are never recomputed. They are slightly tighter than AMD's:
+    its second bound, the old degree plus the new element, here also drops
+    the pivot, so the ordering can differ from AMD's beyond ties
 
 In C, `invp` receives the inverse permutation, and `options` points to an
-`md_options` whose fields are the last five parameters (`NULL` for the
+`md_options` whose fields are the last six parameters (`NULL` for the
 defaults; see `md_defaults` in `md.h`).

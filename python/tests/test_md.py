@@ -27,6 +27,10 @@ def test_options():
     assert sorted(invp.tolist()) == list(range(8))
     assert md(XADJ, ADJNCY, vwght=np.ones(8, dtype=int)).tolist() == INVP
 
+    for external in (False, True):
+        invp = md(XADJ, ADJNCY, external=external, exact=False)
+        assert sorted(invp.tolist()) == list(range(8))
+
 
 def test_heavy():
     # a path on 6 vertices, every weight 100: the space for a reachable set

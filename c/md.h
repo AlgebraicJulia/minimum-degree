@@ -45,6 +45,10 @@ typedef struct {
     int twin;       /* false-twin detection (default 0) */
     int compress;   /* merge the vertices with the same closed neighborhood
                        first (default 0) */
+    int exact;      /* exact degrees; otherwise the approximate degrees of
+                       AMD (upper bounds, never recomputed), tightened by
+                       the weight of the pivot in AMD's second bound
+                       (default 1) */
 } md_options;
 
 /* set the default options */
