@@ -1,0 +1,29 @@
+# The first test set: the 26 matrices of Amestoy, Davis and Duff, "An approximate minimum degree
+# ordering algorithm" (1996), Table 1, in the order of that table, and GUPTA1; from SuiteSparse.
+Simon/raefsky3
+Simon/venkat01
+HB/bcsstk32
+FIDAP/ex19
+HB/bcsstk30
+Boeing/ct20stif
+Nasa/nasasrb
+Simon/olafu
+Simon/raefsky1
+Boeing/crystk03
+Simon/raefsky4
+Boeing/crystk02
+HB/bcsstk33
+HB/bcsstk31
+FIDAP/ex11
+Mulvey/finan512
+Goodwin/rim
+Simon/bbmat
+FIDAP/ex40
+Wang/wang4
+Mallya/lhr34
+Wang/wang3
+Mallya/lhr71
+HB/orani678
+HB/psmigr_1
+Simon/appu
+Gupta/gupta1

@@ -91,3 +91,14 @@ repeated entries; `md_check` (`md_l_check`) checks that too, in O(m + n) time.
 In C, `invp` receives the inverse permutation, and `options` points to an
 `md_options` whose fields are the last six parameters (`NULL` for the
 defaults; see `md_defaults` in `md.h`).
+
+## Benchmarks
+
+`bench/` has the scripts and raw results behind the experiments of the paper *Minimum Degree
+Orderings in Linear Space and Conditionally Optimal Time* (R. Samuelson, I. Kadosh, J. Fairbanks);
+see `bench/README.md`. The paper reports version 1.0.0.
+
+## License
+
+MIT (`LICENSE`). `bench/csrc/` includes files of SuiteSparse AMD (BSD-3-Clause, `AMD-LICENSE`) and
+METIS (Apache-2.0, `METIS-LICENSE`), used by the benchmarks only.

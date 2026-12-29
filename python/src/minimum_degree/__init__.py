@@ -12,7 +12,7 @@ import os
 import numpy as np
 
 __all__ = ["md", "check"]
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 # return values of the C library
 _MD_OK = 0

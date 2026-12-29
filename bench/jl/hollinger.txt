@@ -1,0 +1,29 @@
+# The third test set: the Hollinger group of SuiteSparse, three macroeconomic models stacked over T
+# periods, every distinct pattern, by model and T. The scaled variants (sc) have the same patterns and
+# are left out, except g7jac050, which SuiteSparse has only as g7jac050sc. Table 3 shows g7jac (CEPII's
+# G7marmotte); jan99jac (Bank of Canada) and mark3jac (IMF MULTIMOD Mark III) are the controls.
+Hollinger/g7jac010
+Hollinger/g7jac020
+Hollinger/g7jac040
+Hollinger/g7jac050sc
+Hollinger/g7jac060
+Hollinger/g7jac080
+Hollinger/g7jac100
+Hollinger/g7jac120
+Hollinger/g7jac140
+Hollinger/g7jac160
+Hollinger/g7jac180
+Hollinger/g7jac200
+Hollinger/jan99jac020
+Hollinger/jan99jac040
+Hollinger/jan99jac060
+Hollinger/jan99jac080
+Hollinger/jan99jac100
+Hollinger/jan99jac120
+Hollinger/mark3jac020
+Hollinger/mark3jac040
+Hollinger/mark3jac060
+Hollinger/mark3jac080
+Hollinger/mark3jac100
+Hollinger/mark3jac120
+Hollinger/mark3jac140

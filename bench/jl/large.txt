@@ -1,0 +1,22 @@
+# The second test set: the matrices of Chang, Bulu\c{c} and Demmel, "Parallelizing the approximate
+# minimum degree ordering algorithm: strategies and evaluation", arXiv:2504.17097v2 (2026), Table 4.1,
+# smallest first. VLSI/stokes and M3E/Cube5317k could not be obtained, and are commented out. M3E/ are
+# from C. Janna's M3E collection (https://www.dmsa.unipd.it/~janna/Matrices/), the rest from SuiteSparse.
+# Matrices with more than 5e7 entries are read by the streaming parser of largeio.jl.
+# Group/name, n, entries (as listed by SuiteSparse or M3E), source.
+ND/nd24k	72000	28715634	CBD25
+GHS_psdef/ldoor	952203	42493817	CBD25
+Janna/Serena	1391349	64531701	CBD25
+Dziekonski/dielFilterV3real	1102824	89306020	CBD25
+Janna/ML_Geer	1504002	110879972	CBD25
+Janna/Flan_1565	1564794	117406044	CBD25
+Janna/Cube_Coup_dt0	2164760	127206144	CBD25
+Janna/Bump_2911	2911419	127729899	CBD25
+#M3E/Cube5317k	5317443	222615369	CBD25
+Fluorem/HV15R	2017169	283073458	CBD25
+Janna/Queen_4147	4147110	329499284	CBD25
+#VLSI/stokes	11449533	349321980	CBD25
+M3E/guenda11m	11452398	512484300	CBD25
+M3E/agg14m	14106408	633142730	CBD25
+M3E/rtanis44m	44798517	747633815	CBD25
+Schenk/nlpkkt240	27993600	774472352	CBD25

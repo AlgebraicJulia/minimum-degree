@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "minimum-degree"
-version = "0.1.0"
+version = "1.0.0"
 description = "The exact minimum degree algorithm"
 requires-python = ">=3.8"
 dependencies = ["numpy"]

@@ -11,3 +11,12 @@ c/example
 python/build/
 python/src/*.egg-info/
 __pycache__/
+
+# benchmarks: compiled code, matrices, the netlib routines (not redistributed), generated tables
+*.so
+*.o
+bench/data/
+bench/netlib/amdexa.f
+bench/netlib/amdtru.f
+bench/tables/
+bench/results/chunks/
